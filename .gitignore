@@ -1,0 +1,13 @@
+# Binaries
+envoy-verifier
+
+# Build Artifacts
+dafny-go-output-go/
+src/*-go/
+
+# System
+.DS_Store
+
+# Go (if generated in root)
+go.mod
+go.sum

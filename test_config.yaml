@@ -1,0 +1,25 @@
+{
+  "listeners": [
+    {
+      "name": "listener_0",
+      "address": "0.0.0.0",
+      "port": 80,
+      "virtual_hosts": [
+        {
+           "name": "main_vh",
+           "domains": ["*"],
+           "routes": [
+             {
+               "match": { "prefix": "/api" },
+               "route": { "cluster": "api_service" }
+             },
+             {
+               "match": { "prefix": "/" },
+               "route": { "cluster": "web_service" }
+             }
+           ]
+        }
+      ]
+    }
+  ]
+}
